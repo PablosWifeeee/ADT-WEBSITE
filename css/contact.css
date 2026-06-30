@@ -1,0 +1,57 @@
+/*=================================
+        LOCATION SECTION
+==================================*/
+
+.location{
+
+    padding:100px 120px;
+
+    background:#F8F9FA;
+
+    text-align:center;
+
+}
+
+.location-content{
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.location-content p{
+
+    font-size:1.1rem;
+
+    line-height:1.8;
+
+    margin-bottom:20px;
+
+}
+
+.location-btn{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    background:#1565C0;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px 30px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+}
+
+.location-btn:hover{
+
+    background:#0d47a1;
+
+}

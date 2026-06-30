@@ -1,0 +1,48 @@
+/*=================================
+        GOOGLE FONTS
+==================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@import url("navbar.css");
+@import url("hero.css");
+@import url("about.css");
+@import url("products.css");
+@import url("gallery.css");
+@import url("contact.css");
+@import url("footer.css");
+:root{
+
+    --primary:#0A7A3E;
+    --secondary:#0B5ED7;
+    --dark:#081420;
+    --light:#F8F9FA;
+    --white:#FFFFFF;
+    --grey:#6C757D;
+
+}
+
+/*=================================
+        GLOBAL STYLES
+==================================*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--white);
+
+}
+
